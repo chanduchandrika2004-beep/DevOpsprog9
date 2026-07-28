@@ -6,6 +6,6 @@ COPY . .
 
 RUN pip install -r requirements.txt
 
-EXPOSE 6000
+EXPOSE 7000
 
 CMD ["python","app.py"]

@@ -11,13 +11,13 @@ pipeline {
 
         stage('Run Dev Container') {
             steps {
-                bat 'docker run -d --name dev-container -p 6000:6000 flaskapp'
+                bat 'docker run -d --name dev1-container -p 7000:7000 flaskapp'
             }
         }
 
         stage('Run Test Container') {
             steps {
-                bat 'docker run -d --name test-container -p 6001:6000 flaskapp'
+                bat 'docker run -d --name test1-container -p 7001:7000 flaskapp'
             }
         }
     }
